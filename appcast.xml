@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 254)</title>
+      <pubDate>Sun, 22 Nov 2026 20:05:23 -0700</pubDate>
+      <sparkle:version>254</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Import from Apple Contacts or Gmail starts with nobody selected, so you tick just who you want. Clicking anywhere along the To and Subject bars starts typing. Hints pop up right away when you move from one to the next.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-254/Buckshot-0.5-254.zip" type="application/octet-stream" sparkle:edSignature="cgtzoWdwb0e3yfvJgDO8wtzwVDYw1N+l7qxiraMgXga2MoDSPf4EtUSlFKafDnyxeG4qXGy6N0qUEbwmEVkoAQ==" length="10002917" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 252)</title>
       <pubDate>Sat, 14 Nov 2026 07:26:09 -0700</pubDate>
       <sparkle:version>252</sparkle:version>
