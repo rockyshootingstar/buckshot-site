@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 259)</title>
+      <pubDate>Mon, 30 Nov 2026 06:29:38 -0700</pubDate>
+      <sparkle:version>259</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Big Google Drive attachments upload more reliably, and paid plans are checked more safely.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-259/Buckshot-0.5-259.zip" type="application/octet-stream" sparkle:edSignature="Ul5O8fuRbDBUtlIPfl2dxAU+qBNUbiIkuAyN0iBoOSMqAf9r9ljcXlbKOSilp0Qzl1raGDUo+OE8fJq1cCW0Aw==" length="10006175" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 254)</title>
       <pubDate>Sun, 22 Nov 2026 20:05:23 -0700</pubDate>
       <sparkle:version>254</sparkle:version>
