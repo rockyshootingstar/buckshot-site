@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 260)</title>
+      <pubDate>Wed, 02 Dec 2026 14:01:18 -0700</pubDate>
+      <sparkle:version>260</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Failed send-outs can now be retried. Retry sends only to the people and parts that didn&#x27;t get them, and files are kept until you resend or dismiss.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-260/Buckshot-0.5-260.zip" type="application/octet-stream" sparkle:edSignature="1ckZswlQG7w0dclUCE/YP7F5jfFQ717kBCBUSIyEaWw0XanSHi+zFFwEX5/zMK9EhuvrLEg4DPYcKxONRFPTBA==" length="10139707" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 259)</title>
       <pubDate>Mon, 30 Nov 2026 06:29:38 -0700</pubDate>
       <sparkle:version>259</sparkle:version>
