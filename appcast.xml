@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 267)</title>
+      <pubDate>Tue, 29 Dec 2026 02:24:33 -0700</pubDate>
+      <sparkle:version>267</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Big email send-outs are much faster, and Buckshot no longer freezes while sending. Files for big email send-outs go as Google Drive attachments. Backspace in the To field removes the last person you added. New numbers and emails are only saved to Contacts once you send or schedule.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-267/Buckshot-0.5-267.zip" type="application/octet-stream" sparkle:edSignature="fMdIMHCkoEjWyjnGDGpFACeOZZT3DSB66N8VzSyvzKI496qAYup5CFBFtUI0DWM3O4AS5aGBlFjQLfBSHVqcDg==" length="10912366" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 262)</title>
       <pubDate>Sun, 27 Dec 2026 20:58:25 -0700</pubDate>
       <sparkle:version>262</sparkle:version>
