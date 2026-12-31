@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 272)</title>
+      <pubDate>Thu, 31 Dec 2026 03:25:32 -0700</pubDate>
+      <sparkle:version>272</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Right-click a contact to hide them from your stats, like a test contact of your own. Bring them back any time from Hidden from Stats, at the bottom of the stats details. Adding people to a send-out? The + in the To field now has a New Contact button.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-272/Buckshot-0.5-272.zip" type="application/octet-stream" sparkle:edSignature="Pzo3MKc7aEIRuaaeED1Mgl58+nNMnrZDpwAMHCn4TqK+UFxhF1wGN4KJHBPNpdw8R9Y8ZxAvJsGzF2BE753fDw==" length="11003194" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 269)</title>
       <pubDate>Thu, 31 Dec 2026 03:21:44 -0700</pubDate>
       <sparkle:version>269</sparkle:version>
