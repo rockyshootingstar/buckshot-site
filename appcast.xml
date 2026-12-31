@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 273)</title>
+      <pubDate>Thu, 31 Dec 2026 03:47:29 -0700</pubDate>
+      <sparkle:version>273</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Hold to confirm is gone: Send, Send Now and Quicksend are one click again, and deleting or discarding just asks first, like before.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-273/Buckshot-0.5-273.zip" type="application/octet-stream" sparkle:edSignature="Ry+DWyaAvnF7V4biQ55TfjKLlGRx5RQHgtYB5mfuNtdkdNl+7BBOOa5KsE7/22oHKTJL4hF3NHgbvTvz9BpGAQ==" length="10935239" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 272)</title>
       <pubDate>Thu, 31 Dec 2026 03:25:32 -0700</pubDate>
       <sparkle:version>272</sparkle:version>
