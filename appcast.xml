@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 268)</title>
+      <pubDate>Thu, 31 Dec 2026 03:09:45 -0700</pubDate>
+      <sparkle:version>268</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Typing a message is fast again when a send-out has lots of files attached.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-268/Buckshot-0.5-268.zip" type="application/octet-stream" sparkle:edSignature="Z9qAgjwVmTtxVfJzt8h0eIi+IOrnXS0dDgeN6CyknuCIMbOnsmJN03ZVXJM8+wRlbTSC5nyoBmPi6DAdqVLmCA==" length="10967839" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 267)</title>
       <pubDate>Tue, 29 Dec 2026 02:24:33 -0700</pubDate>
       <sparkle:version>267</sparkle:version>
