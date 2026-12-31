@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 275)</title>
+      <pubDate>Thu, 31 Dec 2026 03:53:29 -0700</pubDate>
+      <sparkle:version>275</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The iMessage / Email / Both menu and others like it now match the rest of the app: separate buttons, with your pick in orange.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-275/Buckshot-0.5-275.zip" type="application/octet-stream" sparkle:edSignature="vPCWnPhxZmTseHCrjW81vHDb/8BhNhHvxCTJAb2DRdj7es/wNg377zxTJap3xDU775bKzIvJZ0DoVTnoobhVDQ==" length="10894583" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 273)</title>
       <pubDate>Thu, 31 Dec 2026 03:47:29 -0700</pubDate>
       <sparkle:version>273</sparkle:version>
