@@ -5,6 +5,15 @@
     <link>https://rockyshootingstar.github.io/buckshot-site/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Buckshot 0.5 (build 279)</title>
+      <pubDate>Thu, 31 Dec 2026 04:44:33 -0700</pubDate>
+      <sparkle:version>279</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Send-outs to 20 or more people now ask how it went with quick faces to tap: speed, freezing, and whether everything arrived. iMessages also go out faster, with a much shorter pause between people.</p>]]></description>
+      <enclosure url="https://github.com/rockyshootingstar/buckshot-site/releases/download/v0.5-279/Buckshot-0.5-279.zip" type="application/octet-stream" sparkle:edSignature="AjSQw3hcZVbVRt5/w5C0HHhApQIEqGlTcXth6b7OnUizs1fZ6JfzEen8Uv25Z3GpxCjBWxePXrZuW/1lEWeJCQ==" length="11067459" />
+    </item>
+    <item>
       <title>Buckshot 0.5 (build 275)</title>
       <pubDate>Thu, 31 Dec 2026 03:53:29 -0700</pubDate>
       <sparkle:version>275</sparkle:version>
